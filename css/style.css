@@ -35,3 +35,8 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
+header h1:hover {
+    color: #007bff; /* Cambia a azul al pasar el mouse */
+    cursor: pointer;
+}
