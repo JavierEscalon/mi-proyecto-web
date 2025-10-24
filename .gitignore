@@ -1,0 +1,10 @@
+# Archivos de log
+*.log
+
+# Archivos temporales de editor
+*.swp
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log
